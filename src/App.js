@@ -285,7 +285,7 @@ export default function App() {
         <div style={{flex:"0 0 42%",overflowY:"auto",background:D.bg}}>
           {/* Tabs */}
           <div style={{display:"flex",borderBottom:`1px solid ${D.border}`,background:D.surface,position:"sticky",top:0,zIndex:10}}>
-            {[["checklist","✅ Checklist"],["overview","📊 Overview"],["history","📈 History"]].map(([t,label])=>(
+            {[["checklist","Checklist"],["overview","Overview"],["history","History"]].map(([t,label])=>(
               <button key={t} onClick={()=>setRTab(t)} style={{flex:1,padding:"12px 4px",border:"none",background:"transparent",cursor:"pointer",fontSize:12,fontWeight:700,fontFamily:"inherit",color:rTab===t?"#60a5fa":D.muted,borderBottom:rTab===t?"2px solid #3b82f6":"2px solid transparent",transition:"all 0.15s"}}>
                 {label}
               </button>
